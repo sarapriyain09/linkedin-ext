@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Personal CRM</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="app-header">
+      <div>
+        <h1>Personal Expert CRM</h1>
+        <p>Manual LinkedIn capture • Safe & private</p>
+      </div>
+      <span class="badge">Manual</span>
+    </header>
+
+    <section class="disclaimer">
+      <p>For personal research and outreach only. Capture runs <strong>only</strong> when you click the button. Delete or export anytime.</p>
+    </section>
+
+    <div class="toolbar">
+      <button id="capture-btn" class="primary">Capture profile</button>
+      <button id="export-btn" class="ghost">Export CSV</button>
+    </div>
+
+    <div id="status-message" class="status" data-tone="info">Idle</div>
+
+    <form class="editor" autocomplete="off">
+      <label>
+        Full name
+        <input id="name-input" type="text" placeholder="Ada Lovelace" />
+      </label>
+      <label>
+        Headline
+        <input id="headline-input" type="text" placeholder="VP Engineering @ ..." />
+      </label>
+      <label>
+        Location
+        <input id="location-input" type="text" placeholder="San Francisco Bay Area" />
+      </label>
+      <label>
+        Email
+        <input id="email-input" type="email" placeholder="name@company.com" />
+      </label>
+      <label>
+        LinkedIn URL
+        <input id="url-input" type="url" placeholder="https://www.linkedin.com/in/..." />
+      </label>
+      <label>
+        About / summary
+        <textarea id="about-input" rows="3" placeholder="Short bio"></textarea>
+      </label>
+      <label>
+        Skills (comma separated)
+        <input id="skills-input" type="text" placeholder="AI, GTM, Venture" />
+      </label>
+      <div class="split">
+        <label>
+          Tags (comma separated)
+          <input id="tags-input" type="text" placeholder="Fintech, Mentor" />
+        </label>
+        <label>
+          Status
+          <select id="status-select">
+            <option value="saved">Saved</option>
+            <option value="contacted">Contacted</option>
+            <option value="replied">Replied</option>
+            <option value="archived">Archived</option>
+          </select>
+        </label>
+      </div>
+      <label>
+        Notes
+        <textarea id="notes-input" rows="3" placeholder="Add manual outreach notes"></textarea>
+      </label>
+      <button type="button" id="save-btn" class="primary">Save to CRM</button>
+    </form>
+
+    <section class="preview-panel">
+      <h2>Preview</h2>
+      <div class="experience-block">
+        <h3>Experience</h3>
+        <ul id="experience-list"></ul>
+      </div>
+      <div class="skills-block">
+        <h3>Skills</h3>
+        <div id="skills-preview" class="chips"></div>
+      </div>
+    </section>
+
+    <section class="prospects-panel">
+      <h2>Recent saves</h2>
+      <div id="prospect-list" class="prospect-list"></div>
+    </section>
+
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>

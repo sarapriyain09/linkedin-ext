@@ -1,0 +1,227 @@
+:root {
+  font-family: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: #f4f5f7;
+  color: #111;
+}
+
+body {
+  margin: 0;
+  padding: 16px;
+  width: 420px;
+  min-height: 640px;
+  background: linear-gradient(180deg, #f9fbff 0%, #f4f5f7 60%);
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+}
+
+.app-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.app-header h1 {
+  font-size: 1.15rem;
+}
+
+.badge {
+  background: #111827;
+  color: #fff;
+  font-size: 0.75rem;
+  padding: 4px 8px;
+  border-radius: 999px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.disclaimer {
+  background: #fff8e1;
+  border: 1px solid #ffe08a;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  margin-bottom: 12px;
+}
+
+.toolbar {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+button {
+  border: none;
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+button.primary {
+  background: #2563eb;
+  color: #fff;
+}
+
+button.primary:hover {
+  background: #1d4ed8;
+}
+
+button.ghost {
+  background: transparent;
+  border: 1px solid #cbd5f5;
+  color: #1d4ed8;
+}
+
+.status {
+  border-radius: 6px;
+  padding: 6px 8px;
+  font-size: 0.85rem;
+  margin-bottom: 12px;
+}
+
+.status[data-tone="info"] {
+  background: #e0f2fe;
+  color: #0c4a6e;
+}
+
+.status[data-tone="success"] {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.status[data-tone="error"] {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.editor {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background: #fff;
+  border-radius: 12px;
+  padding: 12px;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.08);
+  margin-bottom: 16px;
+}
+
+.editor label {
+  display: flex;
+  flex-direction: column;
+  font-size: 0.85rem;
+  gap: 4px;
+}
+
+input,
+textarea,
+select {
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  padding: 8px;
+  font-size: 0.9rem;
+  font-family: inherit;
+}
+
+textarea {
+  resize: vertical;
+}
+
+.split {
+  display: flex;
+  gap: 12px;
+}
+
+.split label {
+  flex: 1;
+}
+
+.preview-panel,
+.prospects-panel {
+  background: #fff;
+  border-radius: 12px;
+  padding: 12px;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.08);
+  margin-bottom: 12px;
+}
+
+.preview-panel h2,
+.preview-panel h3,
+.prospects-panel h2 {
+  margin-bottom: 8px;
+}
+
+#experience-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+#experience-list li {
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 8px;
+}
+
+#experience-list strong {
+  display: block;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.chip {
+  background: #e0e7ff;
+  color: #312e81;
+  padding: 4px 8px;
+  border-radius: 999px;
+  font-size: 0.75rem;
+}
+
+.prospect-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.prospect-tile {
+  border: 1px solid transparent;
+  border-radius: 10px;
+  padding: 10px;
+  background: #f8fafc;
+  cursor: pointer;
+  transition: border 0.2s ease, background 0.2s ease;
+}
+
+.prospect-tile:hover {
+  border-color: #cbd5f5;
+  background: #fff;
+}
+
+.prospect-tile header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 4px;
+  font-size: 0.9rem;
+}
+
+.prospect-tile p {
+  margin: 0 0 4px;
+  font-size: 0.85rem;
+  color: #4b5563;
+}
+
+.prospect-tile small {
+  color: #64748b;
+}
